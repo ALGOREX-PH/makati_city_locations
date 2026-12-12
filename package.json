@@ -3,22 +3,32 @@
   "version": "1.0.0",
   "description": "This npm package contains all Barangay Details and Streets within Makati City",
   "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "makati_barangays.json",
+    "makati_streets.json"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TIGERTIDES/makati_city_locations.git"
+    "url": "git+https://github.com/ALGOREX-PH/makati_city_locations.git"
   },
   "keywords": [
     "makati",
     "city",
-    "locations"
+    "locations",
+    "barangays",
+    "streets",
+    "philippines"
   ],
   "author": "Danielle Bagaforo Meer",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/TIGERTIDES/makati_city_locations/issues"
+    "url": "https://github.com/ALGOREX-PH/makati_city_locations/issues"
   },
-  "homepage": "https://github.com/TIGERTIDES/makati_city_locations#readme"
+  "homepage": "https://github.com/ALGOREX-PH/makati_city_locations#readme"
 }
